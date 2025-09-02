@@ -1,70 +1,174 @@
-# Getting Started with Create React App
+# Mini Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Un dashboard moderno y profesional construido con React, desarrollado como proyecto para la asignatura de **Programación Web** de la **Universidad Libre**. Este proyecto está diseñado para mostrar información de usuario con una interfaz elegante y animaciones suaves, demostrando las mejores prácticas en desarrollo web frontend.
 
-## Available Scripts
+## 📚 Información del Proyecto
 
-In the project directory, you can run:
+- **Asignatura**: Programación Web
+- **Universidad**: Universidad Libre
+- **Desarrollado por**: Juan Sebastián Quinto
+- **Tecnología Principal**: React 19.1.1
+- **Propósito**: Demostrar competencias en desarrollo frontend moderno
 
-### `npm start`
+## 🚀 Características
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Interfaz Moderna**: Diseño limpio con animaciones CSS y efectos visuales
+- **Estados de Carga**: Manejo elegante de estados de carga, error y datos vacíos
+- **Arquitectura Limpia**: Estructura de carpetas organizada siguiendo mejores prácticas
+- **Hooks Personalizados**: Lógica reutilizable encapsulada en hooks
+- **Responsive**: Diseño adaptable a diferentes tamaños de pantalla
+- **Código Limpio**: Implementación de principios SOLID y buenas prácticas
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📱 Captura de Pantalla
 
-### `npm test`
+![Mini Dashboard - Vista en iPad](src/assets/img/iPad-Air-4-localhost.png)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+*Vista del Mini Dashboard ejecutándose en un iPad Air 4, mostrando la interfaz responsive y el diseño moderno del proyecto.*
 
-### `npm run build`
+## 📁 Estructura del Proyecto
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+src/
+├── assets/
+│   ├── img/             # Imágenes del proyecto
+│   │   └── iPad-Air-4-localhost.png
+│   └── styles/          # Archivos CSS organizados
+│       ├── App.css
+│       ├── index.css
+│       └── Dashboard.css
+├── components/
+│   └── ui/              # Componentes de interfaz
+│       └── Dashboard.jsx
+├── hooks/               # Hooks personalizados
+│   └── useUserData.js
+├── utils/               # Funciones utilitarias
+│   └── index.js
+├── constants/           # Constantes de la aplicación
+│   └── index.js
+├── App.js              # Componente principal
+├── index.js            # Punto de entrada
+└── reportWebVitals.js  # Métricas de rendimiento
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Tecnologías Utilizadas
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **React 19.1.1** - Biblioteca principal para la interfaz de usuario
+- **React DOM** - Renderizado en el navegador
+- **CSS3** - Estilos y animaciones avanzadas
+- **JavaScript ES6+** - Lógica de la aplicación con características modernas
+- **Create React App** - Herramienta de configuración y build
 
-### `npm run eject`
+## 🚀 Instalación y Uso
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+1. **Clonar el repositorio**
+   ```bash
+   git clone <url-del-repositorio>
+   cd mini-dashboard
+   ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2. **Instalar dependencias**
+   ```bash
+   npm install
+   ```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. **Ejecutar en modo desarrollo**
+   ```bash
+   npm start
+   ```
+   La aplicación se abrirá en [http://localhost:3000](http://localhost:3000)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+4. **Construir para producción**
+   ```bash
+   npm run build
+   ```
 
-## Learn More
+## 📋 Scripts Disponibles
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- `npm start` - Ejecuta la aplicación en modo desarrollo
+- `npm run build` - Construye la aplicación para producción
+- `npm run eject` - Expone la configuración de webpack (irreversible)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🎨 Características del Dashboard
 
-### Code Splitting
+### Estados del Componente
+- **Estado Vacío**: Muestra un mensaje y botón para cargar datos
+- **Estado de Carga**: Spinner animado con mensaje informativo
+- **Estado con Datos**: Muestra la información del usuario de forma elegante
+- **Estado de Error**: Manejo de errores con opción de reintentar
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Funcionalidades Implementadas
+- Carga simulada de datos con delay configurable
+- Botones de acción para cargar y recargar datos
+- Animaciones suaves y transiciones CSS
+- Diseño responsive y accesible (ver captura de pantalla arriba)
+- Manejo de estados con React Hooks
+- Separación de responsabilidades (hooks, utils, constants)
+- Interfaz optimizada para dispositivos móviles y tablets
 
-### Analyzing the Bundle Size
+## 🔧 Configuración
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Las constantes de la aplicación se encuentran en `src/constants/index.js`:
 
-### Making a Progressive Web App
+- `APP_CONFIG`: Configuración general de la aplicación
+- `DASHBOARD_CONFIG`: Configuración específica del dashboard
+- `DASHBOARD_STATES`: Estados disponibles del dashboard
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🎯 Objetivos de Aprendizaje Cumplidos
 
-### Advanced Configuration
+Este proyecto demuestra el dominio de los siguientes conceptos de Programación Web:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- ✅ **React Fundamentals**: Componentes, props, estado, hooks
+- ✅ **Arquitectura de Aplicaciones**: Separación de responsabilidades
+- ✅ **Manejo de Estado**: useState, useCallback, hooks personalizados
+- ✅ **CSS Moderno**: Animaciones, transiciones, diseño responsive
+- ✅ **Estructura de Proyectos**: Organización profesional de carpetas
+- ✅ **Buenas Prácticas**: Código limpio, nomenclatura, documentación
+- ✅ **Herramientas de Desarrollo**: npm, Create React App, ESLint
 
-### Deployment
+## 📝 Funcionalidades Técnicas
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Hooks Personalizados
+- `useUserData`: Maneja el estado de carga de datos del usuario
+- Implementa patrones de manejo de estado asíncrono
+- Demuestra reutilización de lógica entre componentes
 
-### `npm run build` fails to minify
+### Utilidades
+- `simulateApiCall`: Simula peticiones HTTP con delay
+- `formatDate`: Formateo de fechas
+- `isValidEmail`: Validación de emails
+- `generateId`: Generación de IDs únicos
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Arquitectura
+- Separación clara entre presentación y lógica
+- Componentes reutilizables y modulares
+- Estructura escalable para futuras funcionalidades
+
+## 🎨 Diseño y UX
+
+- **Paleta de Colores**: Colores modernos y profesionales
+- **Tipografía**: Fuentes legibles y jerarquía clara
+- **Animaciones**: Transiciones suaves y feedback visual
+- **Responsive**: Adaptable a móviles, tablets y desktop
+- **Accesibilidad**: Contraste adecuado y navegación por teclado
+
+## 📚 Conceptos de Programación Web Aplicados
+
+1. **Frontend Development**: React, JavaScript ES6+, CSS3
+2. **Component Architecture**: Componentes funcionales y hooks
+3. **State Management**: Manejo local de estado con React
+4. **Styling**: CSS moderno con animaciones y responsive design
+5. **Project Structure**: Organización profesional de código
+6. **Development Tools**: npm, package.json, scripts de build
+7. **Code Quality**: ESLint, buenas prácticas de nomenclatura
+
+## 🚀 Próximas Mejoras
+
+- [ ] Integración con API real (fetch/axios)
+- [ ] Autenticación de usuarios
+- [ ] Persistencia de datos (localStorage)
+- [ ] Temas claro/oscuro
+- [ ] Más componentes de UI reutilizables
+- [ ] Tests unitarios con Jest
+- [ ] Documentación de componentes con Storybook
+- [ ] PWA (Progressive Web App)
+

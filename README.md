@@ -2,6 +2,8 @@
 
 Un dashboard moderno y profesional construido con React, desarrollado como proyecto para la asignatura de **Programación Web** de la **Universidad Libre**. Este proyecto está diseñado para mostrar información de usuario con una interfaz elegante y animaciones suaves, demostrando las mejores prácticas en desarrollo web frontend.
 
+🔗 **Repositorio**: [https://github.com/0xjuans/mini-dashboard](https://github.com/0xjuans/mini-dashboard)
+
 ## 📚 Información del Proyecto
 
 - **Asignatura**: Programación Web
@@ -9,6 +11,14 @@ Un dashboard moderno y profesional construido con React, desarrollado como proye
 - **Desarrollado por**: Juan Sebastián Quinto
 - **Tecnología Principal**: React 19.1.1
 - **Propósito**: Demostrar competencias en desarrollo frontend moderno
+
+## 🌐 Demo en Vivo
+
+Para ver el proyecto en funcionamiento, puedes:
+
+1. **Clonar y ejecutar localmente** (ver sección de instalación)
+2. **Ver el código fuente** en [GitHub](https://github.com/0xjuans/mini-dashboard)
+3. **Revisar la captura de pantalla** mostrada abajo
 
 ## 🚀 Características
 
@@ -62,7 +72,7 @@ src/
 
 1. **Clonar el repositorio**
    ```bash
-   git clone <url-del-repositorio>
+   git clone https://github.com/0xjuans/mini-dashboard.git
    cd mini-dashboard
    ```
 
